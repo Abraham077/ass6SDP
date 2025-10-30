@@ -6,10 +6,10 @@ import coffee.model.CoffeeOrder;
 public class MemberDiscountStrategy implements PricingStrategy {
 
     @Override
-    public double calculatePrice(CoffeeOrder order) {
-        double base = order.basePricePerCup() * order.quantity();
+    public int calculatePrice(CoffeeOrder order) {
+        int base = order.basePricePerCup() * order.quantity();
         if (order.isMember()) {
-            return base * 0.85;
+            return (int) (base * 0.85);
         }
         return base;
     }

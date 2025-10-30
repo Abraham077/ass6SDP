@@ -18,7 +18,7 @@ public class CoffeePriceCalculator {
         this.strategy = Objects.requireNonNull(strategy);
     }
 
-    public double calculate(CoffeeOrder order) {
+    public int calculate(CoffeeOrder order) {
         return strategy.calculatePrice(order);
     }
 }

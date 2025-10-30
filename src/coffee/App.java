@@ -17,12 +17,12 @@ public class App {
         System.out.printf("Basic price (Alice): %.2f ₸%n", calculator.calculate(order1));
 
         calculator.setStrategy(new MemberDiscountStrategy());
-        System.out.printf("Member discount (Alice): %.2f ₸%n", calculator.calculate(order1));
+        System.out.printf("Member discount (Alice): %d ₸%n", calculator.calculate(order1));
 
         calculator.setStrategy(new LargeOrderDiscountStrategy());
-        System.out.printf("Large order discount (Bob): %.2f ₸%n", calculator.calculate(order2));
+        System.out.printf("Large order discount (Bob): %d ₸%n", calculator.calculate(order2));
 
         calculator.setStrategy(new HappyHourStrategy());
-        System.out.printf("Happy Hour price (Alice): %.2f ₸%n", calculator.calculate(order1));
+        System.out.printf("Happy Hour price (Alice): %d ₸%n", calculator.calculate(order1));
     }
 }

@@ -7,10 +7,10 @@ public final class CoffeeOrder {
     private final String customerName;
     private final String coffeeType;
     private final int quantity;
-    private final double basePricePerCup;
+    private final int basePricePerCup;
     private final boolean isMember;
 
-    public CoffeeOrder(String customerName, String coffeeType, int quantity, double basePricePerCup, boolean isMember) {
+    public CoffeeOrder(String customerName, String coffeeType, int quantity, int basePricePerCup, boolean isMember) {
         this.customerName = Objects.requireNonNull(customerName);
         this.coffeeType = Objects.requireNonNull(coffeeType);
         if (quantity <= 0) throw new IllegalArgumentException("Quantity must be > 0");
@@ -23,6 +23,6 @@ public final class CoffeeOrder {
     public String customerName() { return customerName; }
     public String coffeeType() { return coffeeType; }
     public int quantity() { return quantity; }
-    public double basePricePerCup() { return basePricePerCup; }
+    public int basePricePerCup() { return basePricePerCup; }
     public boolean isMember() { return isMember; }
 }
